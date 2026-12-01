@@ -18,7 +18,7 @@ psql -d hemocentro -f sql/consultas.sql # consultas do app e extras
 | `sql/schema.sql` | DDL gerada do dicionário de dados |
 | `sql/seed.sql` | Dados de teste (data de referência: 23/11/2026) |
 | `sql/consultas.sql` | Q1 junção e Q2 subconsulta + agregação (exigidas), Q3–Q6 extras |
-| `sql/hemocentro_backup.sql` | Backup completo do banco (`pg_dump`, esquema + dados). Restaurar: `createdb hemocentro && psql -d hemocentro -f sql/hemocentro_backup.sql` |
+| `sql/hemocentro_backup.sql` | Backup completo do banco (`pg_dump --inserts`: esquema + dados em SQL puro). Restaure com `createdb hemocentro && psql -d hemocentro -f sql/hemocentro_backup.sql` ou abrindo o arquivo no Query Tool do pgAdmin num banco vazio |
 
 ## Aplicação (Java + JDBC, sem ORM)
 
@@ -38,7 +38,7 @@ As colunas, chaves e valores permitidos de cada tabela são lidos do catálogo c
 
 ### Como rodar
 
-Requisitos: JDK 8 ou mais novo e PostgreSQL com o banco `hemocentro` criado (comandos acima).
+Requisitos: JDK 8 ou mais novo e PostgreSQL com o banco `hemocentro` criado (pelos scripts acima ou pelo backup). O driver JDBC já está em `lib/`.
 
 1. Copie `db.properties.example` para `db.properties` e ajuste o usuário e a senha do PostgreSQL.
 2. Na pasta do projeto:

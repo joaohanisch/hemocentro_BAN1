@@ -1,7 +1,7 @@
 -- =====================================================================
 -- Rede de hemocentros: esquema relacional (PostgreSQL)
--- Projeto final de BAN1 e SOFT, UDESC CCT, 2026/2
--- Gerado a partir do dicionário de dados (ban1-projeto-final-dicionario)
+-- Projeto final de BAN1, UDESC CCT, 2026/2
+-- Gerado a partir do dicionário de dados (item 3 do PDF de entrega)
 -- Uso: psql -d hemocentro -f sql/schema.sql
 -- =====================================================================
 
