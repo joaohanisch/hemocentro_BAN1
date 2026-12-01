@@ -1,4 +1,4 @@
-package hemocentro;
+package br.udesc.hemocentro.banco;
 
 import java.sql.Connection;
 import java.sql.DatabaseMetaData;

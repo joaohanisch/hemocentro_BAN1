@@ -1,4 +1,4 @@
-package hemocentro;
+package br.udesc.hemocentro.console;
 
 import java.sql.Date;
 import java.sql.ResultSet;

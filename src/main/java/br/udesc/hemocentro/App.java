@@ -1,4 +1,11 @@
-package hemocentro;
+package br.udesc.hemocentro;
+
+import br.udesc.hemocentro.banco.Conexao;
+import br.udesc.hemocentro.banco.Consultas;
+import br.udesc.hemocentro.banco.Crud;
+import br.udesc.hemocentro.banco.Tabela;
+import br.udesc.hemocentro.console.Entrada;
+import br.udesc.hemocentro.console.Saida;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

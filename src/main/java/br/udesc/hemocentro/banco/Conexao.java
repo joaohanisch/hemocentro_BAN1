@@ -1,4 +1,4 @@
-package hemocentro;
+package br.udesc.hemocentro.banco;
 
 import java.io.FileInputStream;
 import java.io.IOException;

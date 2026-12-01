@@ -1,4 +1,6 @@
-package hemocentro;
+package br.udesc.hemocentro.console;
+
+import br.udesc.hemocentro.banco.Tabela;
 
 import java.math.BigDecimal;
 import java.sql.Date;

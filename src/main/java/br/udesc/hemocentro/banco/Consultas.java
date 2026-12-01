@@ -1,4 +1,6 @@
-package hemocentro;
+package br.udesc.hemocentro.banco;
+
+import br.udesc.hemocentro.console.Saida;
 
 import java.sql.Connection;
 import java.sql.Date;
