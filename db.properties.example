@@ -1,0 +1,4 @@
+# Copie para db.properties e ajuste para o seu PostgreSQL.
+db.url=jdbc:postgresql://localhost:5432/hemocentro
+db.user=postgres
+db.password=postgres
